@@ -2,59 +2,59 @@ module github.com/overmindtech/aws-source
 
 go 1.22.7
 
-toolchain go1.23.5
+toolchain go1.27.5
 
 // Direct dependencies
 require (
 	github.com/MrAlias/otel-schema-utils v0.2.1-alpha
-	github.com/aws/aws-sdk-go v1.55.6
-	github.com/aws/aws-sdk-go-v2 v1.33.0
-	github.com/aws/aws-sdk-go-v2/config v1.29.1
-	github.com/aws/aws-sdk-go-v2/credentials v1.17.54
-	github.com/aws/aws-sdk-go-v2/service/apigateway v1.28.7
-	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.51.7
-	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.44.5
-	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.43.9
-	github.com/aws/aws-sdk-go-v2/service/directconnect v1.30.7
-	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.39.5
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.201.0
-	github.com/aws/aws-sdk-go-v2/service/ecs v1.53.8
-	github.com/aws/aws-sdk-go-v2/service/efs v1.34.6
-	github.com/aws/aws-sdk-go-v2/service/eks v1.56.5
-	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancing v1.28.12
-	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.43.7
-	github.com/aws/aws-sdk-go-v2/service/iam v1.38.7
-	github.com/aws/aws-sdk-go-v2/service/kms v1.37.13
+	github.com/aws/aws-sdk-go v1.55.8
+	github.com/aws/aws-sdk-go-v2 v1.51.5
+	github.com/aws/aws-sdk-go-v2/config v1.34.6
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.6
+	github.com/aws/aws-sdk-go-v2/service/apigateway v1.55.6
+	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.84.6
+	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.81.4
+	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.6
+	github.com/aws/aws-sdk-go-v2/service/directconnect v1.58.6
+	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.6
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.3
+	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.5
+	github.com/aws/aws-sdk-go-v2/service/efs v1.55.6
+	github.com/aws/aws-sdk-go-v2/service/eks v1.108.6
+	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancing v1.44.6
+	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.6
+	github.com/aws/aws-sdk-go-v2/service/iam v1.72.6
+	github.com/aws/aws-sdk-go-v2/service/kms v1.66.3
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.69.7
-	github.com/aws/aws-sdk-go-v2/service/networkfirewall v1.44.10
-	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.32.6
-	github.com/aws/aws-sdk-go-v2/service/rds v1.93.7
-	github.com/aws/aws-sdk-go-v2/service/route53 v1.48.2
+	github.com/aws/aws-sdk-go-v2/service/networkfirewall v1.84.6
+	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.57.6
+	github.com/aws/aws-sdk-go-v2/service/rds v1.139.5
+	github.com/aws/aws-sdk-go-v2/service/route53 v1.76.5
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.74.0
-	github.com/aws/aws-sdk-go-v2/service/sns v1.33.14
-	github.com/aws/aws-sdk-go-v2/service/sqs v1.37.9
-	github.com/aws/aws-sdk-go-v2/service/ssm v1.56.7
-	github.com/aws/aws-sdk-go-v2/service/sts v1.33.9
-	github.com/aws/smithy-go v1.22.1
-	github.com/getsentry/sentry-go v0.31.1
-	github.com/micahhausler/aws-iam-policy v0.4.2
+	github.com/aws/aws-sdk-go-v2/service/sns v1.50.6
+	github.com/aws/aws-sdk-go-v2/service/sqs v1.55.6
+	github.com/aws/aws-sdk-go-v2/service/ssm v1.86.6
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.6
+	github.com/aws/smithy-go v1.34.0
+	github.com/getsentry/sentry-go v0.50.1
+	github.com/micahhausler/aws-iam-policy v0.5.0
 	github.com/overmindtech/discovery v0.33.4
 	github.com/overmindtech/sdp-go v0.106.0
 	github.com/overmindtech/sdpcache v1.6.4
-	github.com/sirupsen/logrus v1.9.3
+	github.com/sirupsen/logrus v1.10.2
 	github.com/sourcegraph/conc v0.3.0
-	github.com/spf13/cobra v1.8.1
-	github.com/spf13/pflag v1.0.5
-	github.com/spf13/viper v1.19.0
-	go.opentelemetry.io/contrib/detectors/aws/ec2 v1.33.0
-	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.58.0
-	go.opentelemetry.io/otel v1.33.0
+	github.com/spf13/cobra v1.10.2
+	github.com/spf13/pflag v1.1.0
+	github.com/spf13/viper v1.21.0
+	go.opentelemetry.io/contrib/detectors/aws/ec2 v1.38.0
+	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
+	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.33.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.33.0
 	go.opentelemetry.io/otel/sdk v1.33.0
-	go.opentelemetry.io/otel/trace v1.33.0
+	go.opentelemetry.io/otel/trace v1.48.0
 	go.uber.org/automaxprocs v1.6.0
-	google.golang.org/protobuf v1.36.3
+	google.golang.org/protobuf v1.36.12
 )
 
 // Transitive dependencies
